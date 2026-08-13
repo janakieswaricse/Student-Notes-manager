@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Student Notes Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <!-- Header -->
+
+        <h1>
+            Student Notes Manager
+        </h1>
+
+
+        <p>
+            Manage your study notes
+        </p>
+
+
+        <!-- Logged-in User -->
+
+        <p>
+            Welcome,
+            <strong id="loggedInUser"></strong>
+        </p>
+
+
+        <!-- Logout -->
+
+        <button
+            class="logout-btn"
+            type="button"
+            onclick="logout()"
+        >
+            Logout
+        </button>
+
+
+        <!-- Add New Note -->
+
+        <h2>
+            Add New Note
+        </h2>
+
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Student Name"
+        >
+
+
+        <input
+            type="text"
+            id="subject"
+            placeholder="Subject"
+        >
+
+
+        <textarea
+            id="note"
+            placeholder="Write your note"
+        ></textarea>
+
+
+        <button
+            type="button"
+            onclick="addNote()"
+        >
+            Add Note
+        </button>
+
+
+        <!-- Search Notes -->
+
+        <h2>
+            Search Notes
+        </h2>
+
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search notes..."
+        >
+
+
+        <!-- Subject Filter -->
+
+        <select id="subjectFilter">
+
+            <option value="all">
+                All Subjects
+            </option>
+
+        </select>
+
+
+        <!-- Total Notes -->
+
+        <p>
+            Total Notes:
+            <strong id="totalNotes">0</strong>
+        </p>
+
+
+        <!-- Notes Display -->
+
+        <div id="noteContainer"></div>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

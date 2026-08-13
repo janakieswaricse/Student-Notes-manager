@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Login - Student Notes Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container login-container">
+
+        <h1>Student Notes Manager</h1>
+
+        <p>Login to manage your study notes</p>
+
+
+        <!-- Login Form -->
+
+        <form id="loginForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                autocomplete="username"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                autocomplete="current-password"
+            >
+
+            <button
+                type="submit"
+            >
+                Login
+            </button>
+
+        </form>
+
+
+        <p id="loginMessage"></p>
+
+
+        <!-- Register -->
+
+        <p>
+            Don't have an account?
+        </p>
+
+        <button
+            type="button"
+            onclick="goToRegister()"
+        >
+            Create Account
+        </button>
+
+    </div>
+
+
+    <!-- IMPORTANT: login.js மட்டும் -->
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

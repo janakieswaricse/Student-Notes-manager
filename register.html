@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container login-container">
+
+        <h1>Create Account</h1>
+
+        <p>
+            Register to manage your study notes
+        </p>
+
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="registerUsername"
+                placeholder="Username"
+            >
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Password"
+            >
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+            >
+
+            <button type="submit">
+                Create Account
+            </button>
+
+        </form>
+
+
+        <p id="registerMessage"></p>
+
+
+        <p>
+            Already have an account?
+        </p>
+
+
+        <button
+            type="button"
+            onclick="goToLogin()"
+        >
+            Back to Login
+        </button>
+
+    </div>
+
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>
